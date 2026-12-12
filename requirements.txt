@@ -1,0 +1,9 @@
+transformers
+torch
+torchaudio
+librosa
+soundfile
+plotly
+pandas
+numpy
+requests
