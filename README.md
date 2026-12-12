@@ -31,8 +31,16 @@
 
 ## Инструкция по запуску
 
-Исследовательский ноутбук в Google Colab
-1. Загрузите `notebooks/Ecomonitoring.ipynb` в [Google Colab](https://colab.research.google.com/).
+### Вариант 1. Исследовательский ноутбук в Google Colab
+1. Загрузите `notebooks/01_model_research.ipynb` в [Google Colab](https://colab.research.google.com/).
 2. Поместите аудиофайлы из `data/samples/` в директорию `data/samples/` внутри среды Colab.
 3. Выполните все ячейки (`Среда выполнения → Выполнить все`).
+
+### Вариант 2. Локальный запуск веб-дашборда (Streamlit)
+```bash
+git clone [https://github.com/skryzhovartem-dot/forestguard-audio.git](https://github.com/skryzhovartem-dot/forestguard-audio.git)
+cd forestguard-audio
+pip install -r requirements.txt
+streamlit run app.py
+```
 
